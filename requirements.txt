@@ -1,0 +1,5 @@
+google-api-python-client==2.202.0
+google-auth==2.63.1
+python-dotenv==1.2.4
+anthropic==2.14.0
+discord.py==2.7.1
